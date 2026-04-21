@@ -1,0 +1,10 @@
+:root {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Block cursor for HUD inputs */
+[data-slot="hud-input"] {
+  caret-color: var(--color-chart-2);
+  caret-shape: block;
+}
